@@ -1,0 +1,1 @@
+Open this folder in VS Code and run index.html with Live Server. All figures and transactions are simulated. Reset restores initial groups. No external assets or dependencies. Forecast assumes 20 to 70 completed groups per month at ₹90 gross revenue each.
